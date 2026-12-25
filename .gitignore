@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output (SmartPark-Direct.html IS intentionally committed for double-click direct access!)
+dist/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

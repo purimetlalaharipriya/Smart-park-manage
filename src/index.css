@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-park-primary: #166534;
+  --color-park-dark: #14532D;
+  --color-park-secondary: #22C55E;
+  --color-park-light: #DCFCE7;
+  --color-park-bg: #F0FDF4;
+  --color-park-surface: #FFFFFF;
+  --color-park-ink: #1F2937;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F0FDF4;
+    color: #1F2937;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  /* Custom subtle scrollbars in green natural tone */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F0FDF4;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #86EFAC;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #166534;
+  }
+}
+
+/* Subtle civic botanical grid accent */
+.bg-civic-pattern {
+  background-color: #14532D;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(34, 197, 94, 0.22), transparent 42%),
+    radial-gradient(circle at 85% 80%, rgba(22, 101, 52, 0.55), transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: auto, auto, 40px 40px, 40px 40px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s ease-out both;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.28s ease-out both;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
